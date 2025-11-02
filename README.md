@@ -1,53 +1,53 @@
-## Tailwind Constructs
+# Tailwind Constructs
 
-A contained environment for structural testing and visual calibration using Tailwind CSS.  
-The focus is precision, proportion, and the silent logic behind reusable design language.  
+A workspace for experimenting with structure, spacing, and consistency using Tailwind CSS.  
+The goal is to understand how design decisions translate into clean, maintainable systems.  
 
 ---
 
 ## Overview
-This workspace treats interface design as a sequence of controlled studies.  
-Each file isolates one idea—spacing, scale, contrast, or motion—and translates it into pattern.  
-The code is minimal, the intent exacting.
+Each file isolates one visual idea—layout, scale, contrast, or motion—and translates it into a pattern.  
+The emphasis is on clarity and rhythm in how elements relate to each other.  
 
 ---
 
 ## Structure
-/src → atomic layouts, typographic scaffolds, interaction tests  
+/src → layout and interaction studies  
 /config → Tailwind configuration variants and tokens  
-/notes → pattern logs, reference sketches, and iteration records
+/notes → quick references and pattern logs  
 
 ---
 
 ## Principles
-- Utilities are syntax for intent.  
-- Balance emerges from subtraction.  
-- Movement and stillness share the same grid.  
-- Every component should explain itself without naming itself.  
+- Utilities define structure, not decoration.  
+- Keep changes intentional and minimal.  
+- Let spacing and proportion guide rhythm.  
+- Components should make sense at a glance.  
 
 ---
 
 ## Tasks
-- **Establish Baseline:** create a root layout grid using Tailwind spacing utilities only.  
-- **Tone System:** define a typographic scale and color tokens in `tailwind.config.js`.  
-- **Modular Frame:** construct a responsive two-column layout without writing custom CSS.  
-- **Interaction Layer:** introduce hover and focus states that imply motion but remain static.  
-- **Documentation Pass:** note visual rhythm adjustments directly inside component comments.  
+- **Baseline Layout:** create a grid using Tailwind spacing utilities.  
+- **Typography:** define a type scale and color set in `tailwind.config.js`.  
+- **Responsive Frame:** build a flexible two-column layout using only utility classes.  
+- **State Details:** add hover and focus modifiers to show interaction states.  
+- **Documentation:** record adjustments directly in component comments.  
 
 ---
 
 ## Example Links
-- **Layout Grammar:** [`/src/layout-grid.html`](src/layout-grid.html) — tests proportional spacing, viewport scaling, and rhythm.  
-- **Tone System:** [`/config/tailwind.config.js`](config/tailwind.config.js) — establishes typography, color tokens, and state logic.  
+- **Layout Grid:** [`/src/layout-grid.html`](src/layout-grid.html) — explores proportional spacing and alignment.  
+- **Tone System:** [`/config/tailwind.config.js`](config/tailwind.config.js) — defines typography, colors, and state logic.  
 
 ---
 
 ## Notes
-No frameworks, no bundlers. The objective is refinement through reduction.  
-Each commit should show restraint—and just enough spectacle to suggest there’s more beneath the surface.  
+No frameworks or build tools are required.  
+Keep commits small, readable, and purposeful.  
+Favor clarity over abstraction.  
 
 ---
 
 ### About
-> Structural studies in Tailwind CSS — focused on rhythm, proportion, and visual logic.  
-> Built as a private design system sandbox for controlled experiments in scale and balance.
+> A minimal Tailwind CSS workspace for layout and design pattern studies.  
+> Focused on spacing, rhythm, and consistency through simple, reusable structures.
